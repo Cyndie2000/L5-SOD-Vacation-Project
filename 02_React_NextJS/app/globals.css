@@ -1,0 +1,121 @@
+
+@import "tailwindcss";
+
+/* LIGHT MODE */
+
+:root {
+  --background: #f5eedc;
+  --foreground: #263d3d;
+  --surface: #ffffff;
+  --primary: #174f50;
+  --secondary: #a995d6;
+  --accent: #e99583;
+  --muted: #687878;
+  --border: #e5dfd2;
+}
+
+/* DARK MODE */
+
+:root[data-theme="dark"] {
+  --background: #172b2c;
+  --foreground: #f5eedc;
+  --surface: #263d3d;
+  --primary: #a995d6;
+  --secondary: #d5c7f1;
+  --accent: #e99583;
+  --muted: #c0ceca;
+  --border: #3b5554;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* PAGE BACKGROUNDS */
+
+.bg-gray-100 {
+  background-color: var(--background) !important;
+}
+
+.bg-white {
+  background-color: var(--surface) !important;
+}
+
+.bg-gray-200 {
+  background-color: var(--border) !important;
+}
+
+/* TEXT COLOURS */
+
+.text-gray-800 {
+  color: var(--foreground) !important;
+}
+
+.text-gray-600,
+.text-gray-500 {
+  color: var(--muted) !important;
+}
+
+/* BRAND COLOURS */
+
+.bg-blue-700 {
+  background-color: var(--primary) !important;
+}
+
+.bg-blue-600 {
+  background-color: var(--secondary) !important;
+}
+
+.text-blue-700 {
+  color: var(--primary) !important;
+}
+
+.text-blue-200 {
+  color: var(--secondary) !important;
+}
+
+/* BUTTON HOVER COLOURS */
+
+.hover\:bg-blue-800:hover {
+  background-color: var(--accent) !important;
+}
+
+.hover\:text-blue-200:hover {
+  color: var(--accent) !important;
+}
+
+/* COMPLETION COLOURS */
+
+.bg-green-500,
+.bg-green-600 {
+  background-color: #648f78 !important;
+}
+
+.text-green-600 {
+  color: #648f78 !important;
+}
+
+/* DARK MODE ADJUSTMENTS */
+
+:root[data-theme="dark"] .bg-gray-200 {
+  background-color: #354b4a !important;
+}
+
+:root[data-theme="dark"] .text-green-600 {
+  color: #9bd2ae !important;
+}
